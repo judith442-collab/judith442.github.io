@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu destino soñado</title>
+  <link href="final.css" rel="stylesheet">
+</head>
+
+<body>
+<header>
+  <nav aria-label="Principal">
+    <a class="brand" href="https://www.google.com/">
+      <img src="Logo.png" alt="Logo">
+    </a>
+
+    <ul>
+      <li><a href="http://127.0.0.1:5500/SERVICIOS1%20ENLACES/ANTONIO_COTRINA/indexWEB.html">Inicio</a></li>
+      <li><a href="http://127.0.0.1:5500/SERVICIOS1%20ENLACES/servicios.html">Vuelos</a></li>
+      <li><a href="#alojamientos">Alojamientos</a></li>
+      <li><a href="#paquetes">Paquetes</a></li>
+      <li><a href="http://127.0.0.1:5500/SERVICIOS1%20ENLACES/DIEGO_PAREDES/Final.html">Contacto</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <article class="card">
+      <span class="badge">50% OFF</span>
+      <h1 id="hero-title">+1,200 viajeros atendidos en 2024</h1>
+      <p>Aceptamos efectivo, transferencia, tarjetas y Yape.</p>
+
+      <ul class="pay" aria-label="Medios de pago">
+        <li>VISA</li>
+        <li>Mastercard</li>
+        <li>Amex</li>
+        <li>Diners</li>
+        <li>Yape</li>
+        <li>Transf.</li>
+      </ul>
+
+      <p>
+        <a class="boton primero" href="https://wa.me/51972712709" target="_blank">
+          Cotiza por WhatsApp
+        </a>
+      </p>
+    </article>
+
+    <figure class="illus">
+      <img  src="Logo2.png" alt="Ilustración / imagen destacada" height="100%"; width="200px" >
+    </figure>
+  </section>
+
+  <!-- BANCOS -->
+  <section class="strip" aria-labelledby="bancos-title">
+    <h2 id="bancos-title">¡Hasta 50% de descuento y cuotas sin intereses!</h2>
+    <ul class="banks" aria-label="Bancos aliados">
+      <li>BCP</li>
+      <li>BBVA</li>
+      <li>Scotiabank</li>
+      <li>Interbank</li>
+      <li>BanBif</li>
+    </ul>
+  </section>
+
+  <!-- REGISTRO + MAPA -->
+  <section class="signup" aria-labelledby="registro-title">
+    <article class="card">
+      <h2 id="registro-title">Ofertas exclusivas al registrarte</h2>
+      <form onsubmit="event.preventDefault(); alert('Registro enviado');">
+        <label class="sr-only" for="nombre">Nombre completo</label>
+        <input id="nombre" class="input" type="text" placeholder="Nombre completo*" required>
+
+        <label class="sr-only" for="correo">Correo</label>
+        <input id="correo" class="input" type="email" placeholder="Correo*" required>
+
+        <label class="sr-only" for="pass">Contraseña</label>
+        <input id="pass" class="input" type="password" placeholder="Contraseña*" required>
+
+        <button class="boton primero full" type="submit">QUIERO RECIBIRLAS GRATIS</button>
+        <p><small>* Campos obligatorios</small></p>
+      </form>
+    </article>
+
+    <aside class="card" aria-labelledby="ubicacion-title">
+      <h2 id="ubicacion-title">Ubicación</h2>
+      <iframe
+        class="map"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.325195326392!2d-77.07891432406655!3d-12.089875588150374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c9a0fa0e2e4b%3A0x187bcb762c17f535!2sJr.%20San%20Mart%C3%ADn%20541%2C%20San%20Miguel%2015086!5e0!3m2!1ses-419!2spe!4v1760235649882!5m2!1ses-419!2spe">
+      </iframe>
+    </aside>
+  </section>
+
+  <!-- Información de contacto -->
+  <section class="info" aria-labelledby="info-title">
+    <h2 id="info-title" >Información de contacto</h2>
+
+    <address>
+      <p><strong>Dirección:</strong> Jr San Martín 541, Lima – Perú</p>
+      <p><strong>Teléfono:</strong> <a href="tel:+51972712709">972 712 709</a></p>
+      <p><strong>Correo:</strong> <a href="mailto:informes@tudestinosonado.com">informes@tudestinosonado.com</a></p>
+      <p><strong>Horario:</strong> Lun–Vie 9:30–13:00 y 14:00–20:00 / Sáb 9:30–13:00</p>
+    </address>
+  </section>
+
+  <!-- Noticias -->
+  <section class="news" aria-labelledby="news-title">
+    <h2 id="news-title">Noticias</h2>
+    <form onsubmit="event.preventDefault(); alert('Suscripción enviada');">
+      <label class="sr-only" for="nl">Correo electrónico</label>
+      <input id="nl" type="email" placeholder="Tu correo" required>
+      <button class="boton primero" type="submit">Suscribirse</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+
+<small>Lima, Perú — © 2025 Tu Destino Soñado</small>
+  
+</footer>
+
+</body>
+</html>

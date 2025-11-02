@@ -1,0 +1,292 @@
+body {
+    background-color: #F4F7FF;
+
+}
+
+
+header {  
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  
+}
+
+.cabecera-transparente {
+  position: fixed;          
+  top: 0;
+  left: 0;
+  width: 100px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px 50px;
+  background-color: rgba(255, 255, 255, 0.1); 
+  backdrop-filter: blur(8px);       
+  z-index: 10000;
+
+}
+
+
+.menu {
+z-index: 3;
+
+}
+
+h1 {
+  color: rgb(18, 43, 158);
+  font-size: 58px;
+  font-family: cursive;
+  border-radius: 25px;
+  padding: 15px 100px;
+  text-shadow: 4px 4px 3px black;
+  margin: 25px;                     /* Quita el margen por defecto */
+  line-height: 1.2;
+
+}
+
+header img {
+  width: 400px;
+  height: auto;
+  border-radius: 50%;
+  justify-self: start;
+  margin: 25px;
+  
+}
+
+.titulogeneral {
+    font-size: 140px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5px;
+    text-shadow: 20px 20px 8px black;
+    
+    
+}
+
+.menu_principal {
+    display: flex;
+    font-size: 30px;
+    flex-direction: row;
+    gap: 70px;
+    justify-content: end;
+    font-weight: bold;
+   
+}
+  
+li {
+    list-style: none;
+    color: black;
+    background-color:#F4F7FF;
+    border-radius: 19px;
+    border: 3px solid rgb(17, 17, 17);
+    padding: 10px;
+    margin:25px 35px;
+    text-shadow: 5px 5px 6px white;
+    box-shadow: 8px 8px 4px rgb(206, 113, 113);
+}
+
+.banner_inicio {
+
+    display: flex;
+    flex-direction: row;
+    max-width: 4200px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    column-gap: 15px;
+    row-gap: 25px;
+
+}
+
+.banner_inicio img {
+  width: calc(33.33% - 25px); /* 3 imágenes por fila */
+  border-radius: 110px;
+  border: 7px solid rgb(17, 15, 15);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  object-fit: cover;
+  
+} 
+
+.fondo_sobre_nosotros {
+
+    background-color: rgb(75, 132, 238);
+    border-radius: 350px 60px;
+    padding: 50px;
+
+}
+
+.titulo_sobre_nosotros {
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 5px;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    color: white;
+    text-shadow: 15px 15px 10px gray;
+
+}
+
+.sobre_nosotros_contenido {
+     flex-direction: row;
+     display: flex;
+     justify-content: center;
+     gap: 25px;
+    
+}
+
+.subtitulosdeH2 {
+    flex-direction: row;
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 5px;
+    margin: 5px;
+    text-shadow: 14px 14px 10px gray;
+
+}
+
+.negritas {
+    font-weight: bold;
+    font-size: 17px;
+
+}
+
+p {
+     text-align: justify;
+     background-color: white;
+     border-radius: 10px 100px;
+     padding: 25px;
+     margin: 25px;
+     font-size: 20px;
+     box-shadow: 18px 18px 15px gray;
+
+}
+
+.generalcapacidadesempresariales {
+    display: flex;
+    justify-content:center;
+
+}
+
+.tituloh3 {
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 8px;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    color: white;
+    text-shadow: 15px 15px 10px gray;
+    
+}
+
+.fondo_sobre_capacidades {
+    background-image: url("imag/selva1.jpg"); /*ruta de la imagen fondo*/
+    background-size: cover;       /* La imagen ocupa todo el fondo */
+    background-position: center;  /* Centrada */
+    background-repeat: no-repeat; /* No se repite */
+    height: 1000px;                /* Ocupa toda la pantalla (alto completo) */
+    width: 3000px;                  /* Ancho completo */
+    border-radius:25px 150px;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    
+}
+
+#negritascapacidadesnumber {
+    font-weight: bold;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#negritascapacidadestext {
+    font-weight: bold;
+
+}
+#fondocapacidad1 {
+    margin: 30px;
+    background-image: url("imag/costa/costa2.jpg");
+    background-size: cover;       /* La imagen ocupa todo el fondo */
+    background-position: center;  /* Centrada */
+    height: 200px;                /* Ocupa toda la pantalla (alto completo) */
+    width: 400px;                  /* Ancho completo */
+    border-radius:25px;
+    padding: 20px;
+    border: 5px solid white;
+    box-shadow: 15px 15px 7px white;
+
+}
+
+#fondocapacidad2 {
+    margin: 30px;
+    background-image: url("imag/costa/costa3.jpg"); /* La imagen huacachina */
+    background-size: cover;       /* La imagen ocupa todo el fondo */
+    background-position: center;  /* Centrada */
+    height: 200px;                /* Ocupa toda la pantalla (alto completo) */
+    width: 400px;                  /* Ancho completo */
+    border-radius:25px;
+    padding: 20px;
+    border: 5px solid white;
+    box-shadow: 15px 15px 7px white;
+    margin: 400px 25px 0px 25px;
+
+}
+
+#fondocapacidad3 {
+    margin: 30px;
+    background-image: url("imag/sierra/sierra2.jpg"); /* La imagen plaza de cusco */
+    background-size: cover;       /* La imagen ocupa todo el fondo */
+    background-position: center;  /* Centrada */
+    height: 200px;                /* Ocupa toda la pantalla (alto completo) */
+    width: 400px;                  /* Ancho completo */
+    border-radius:25px;
+    padding: 20px;
+    border: 5px solid white;
+    box-shadow: 15px 15px 7px white;
+
+}
+
+#fondocapacidad4 {
+    margin: 30px;
+    background-image: url("imag/selva/selva3.webp"); /* La imagen_TPP_castillo lamas */
+    background-size: cover;       /* La imagen ocupa todo el fondo */
+    background-position: center;  /* Centrada */
+    height: 200px;                /* Ocupa toda la pantalla (alto completo) */
+    width: 400px;                  /* Ancho completo */
+    border-radius:25px;
+    padding: 20px;
+    border: 5px solid white;
+    box-shadow: 15px 15px 7px white;
+    margin: 400px 45px 0px 25px;
+
+}
+
+#footer {
+    text-align: center;
+    text-shadow: 5px 5px 4px rgb(221, 177, 177);
+    font-size: 30px;
+    padding: 50px;
+
+}
+
+#frasepiedepagina {
+    font-size: 25px;
+    font-weight: bold;
+  
+}
